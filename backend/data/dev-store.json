@@ -1,0 +1,68 @@
+{
+  "users": [
+    {
+      "_id": "9a629a7f-a1e4-405f-b053-9388a7506322",
+      "name": "HEMAGIRI RAJ S",
+      "email": "hemagiri645@gmail.com",
+      "password": "$2a$10$7jgj22neLyEopgJ21Hwib.v/CUOai0.vCH.Jcdn4PCOxt0fE2BH9G",
+      "platform": "Swiggy",
+      "trust_score": 75,
+      "role": "user",
+      "active_policy": "2e32b0b0-3b3f-478b-821c-3a0315fcc492",
+      "createdAt": "2026-04-02T07:12:36.032Z"
+    },
+    {
+      "_id": "626eac91-6029-4496-92db-fa3009c7903b",
+      "name": "InsurNova Demo User",
+      "email": "demo@insurnova.com",
+      "password": "$2a$10$dyQvF1Ln778ElKyx/dHz1u9gTn047FirZHuowZhpwtneZvcs3LlWm",
+      "platform": "Swiggy",
+      "trust_score": 78,
+      "role": "user",
+      "active_policy": "1cce1507-e1f9-4883-84b7-6b6a74b8c92f",
+      "createdAt": "2026-04-02T07:20:48.054Z"
+    }
+  ],
+  "policies": [
+    {
+      "_id": "2e32b0b0-3b3f-478b-821c-3a0315fcc492",
+      "user": "9a629a7f-a1e4-405f-b053-9388a7506322",
+      "premium": 414,
+      "coverage": 30000,
+      "status": "active",
+      "covered_events": [
+        "rain",
+        "heat",
+        "pollution",
+        "curfew"
+      ],
+      "start_date": "2026-04-02T07:24:06.646Z",
+      "end_date": "2026-05-02T07:24:06.646Z",
+      "claims_made": 0,
+      "total_payout": 0,
+      "createdAt": "2026-04-02T07:12:36.396Z",
+      "updatedAt": "2026-04-02T07:24:06.646Z"
+    },
+    {
+      "_id": "1cce1507-e1f9-4883-84b7-6b6a74b8c92f",
+      "user": "626eac91-6029-4496-92db-fa3009c7903b",
+      "premium": 500,
+      "coverage": 50000,
+      "status": "inactive",
+      "covered_events": [
+        "rain",
+        "heat",
+        "pollution",
+        "curfew"
+      ],
+      "start_date": null,
+      "end_date": null,
+      "claims_made": 0,
+      "total_payout": 0,
+      "createdAt": "2026-04-02T07:20:48.136Z",
+      "updatedAt": "2026-04-02T07:20:48.136Z"
+    }
+  ],
+  "claims": [],
+  "events": []
+}
